@@ -1,0 +1,360 @@
+[
+  {
+    "num": "1",
+    "date": "Mon April 1",
+    "topic": "Overview, tokenization (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_01.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_01.py"
+      }
+    ],
+    "materials_text": "lecture_01.py",
+    "deadlines": "Assignment 1 out [code] [preview] [leaderboard]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment1-basics"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment1-basics/blob/master/cs336_spring2024_assignment1_basics.pdf"
+      },
+      {
+        "text": "leaderboard",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment1-basics-leaderboard"
+      }
+    ]
+  },
+  {
+    "num": "2",
+    "date": "Wed April 3",
+    "topic": "Pytorch, resource accounting (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_02.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_02.py"
+      }
+    ],
+    "materials_text": "lecture_02.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "3",
+    "date": "Mon April 8",
+    "topic": "Architectures, hyperparameters (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 3.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%203%20-%20architecture.pdf"
+      }
+    ],
+    "materials_text": "lecture 3.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "4",
+    "date": "Wed April 10",
+    "topic": "Mixture of experts (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 4.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%204%20-%20details%20%2B%20MoEs.pdf"
+      }
+    ],
+    "materials_text": "lecture 4.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "5",
+    "date": "Mon April 15",
+    "topic": "GPUs (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 5.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%205%20-%20GPUs.pdf"
+      }
+    ],
+    "materials_text": "lecture 5.pdf",
+    "deadlines": "Assignment 1 due",
+    "deadline_links": []
+  },
+  {
+    "num": "6",
+    "date": "Wed April 17",
+    "topic": "Kernels, Triton (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_06.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_06.py"
+      }
+    ],
+    "materials_text": "lecture_06.py",
+    "deadlines": "Assignment 2 out [code] [preview]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment2-systems"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment2-systems/blob/master/cs336_spring2024_assignment2_systems.pdf"
+      }
+    ]
+  },
+  {
+    "num": "7",
+    "date": "Mon April 22",
+    "topic": "Parallelism (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 7.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%207%20-%20Parallelism%20basics.pdf"
+      }
+    ],
+    "materials_text": "lecture 7.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "8",
+    "date": "Wed April 24",
+    "topic": "Parallelism (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_08.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_08.py"
+      }
+    ],
+    "materials_text": "lecture_08.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "9",
+    "date": "Mon April 29",
+    "topic": "Scaling laws (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 9.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%209%20-%20Scaling%20laws%20basics.pdf"
+      }
+    ],
+    "materials_text": "lecture 9.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "10",
+    "date": "Wed May 1",
+    "topic": "Scaling laws (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 10.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%2010%20-%20Scaling%20details.pdf"
+      }
+    ],
+    "materials_text": "lecture 10.pdf",
+    "deadlines": "Assignment 2 due Assignment 3 out [code] [preview]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment3-scaling"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment3-scaling/blob/master/cs336_spring2024_assignment3_scaling.pdf"
+      }
+    ]
+  },
+  {
+    "num": "11",
+    "date": "Mon May 6",
+    "topic": "Data (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_11.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_11.py"
+      }
+    ],
+    "materials_text": "lecture_11.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "12",
+    "date": "Wed May 8",
+    "topic": "Data (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_12.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_12.py"
+      }
+    ],
+    "materials_text": "lecture_12.py",
+    "deadlines": "Assignment 3 due",
+    "deadline_links": []
+  },
+  {
+    "num": "",
+    "date": "Sat May 11",
+    "topic": "",
+    "topic_links": [],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "Assignment 4 out [code] [preview] [leaderboard]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment4-data"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment4-data/blob/master/cs336_spring2024_assignment4_data.pdf"
+      },
+      {
+        "text": "leaderboard",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment4-data-leaderboard"
+      }
+    ]
+  },
+  {
+    "num": "13",
+    "date": "Mon May 13",
+    "topic": "Data (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_13.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_13.py"
+      }
+    ],
+    "materials_text": "lecture_13.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "14",
+    "date": "Wed May 15",
+    "topic": "Data (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_14.py",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/lecture_14.py"
+      }
+    ],
+    "materials_text": "lecture_14.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "15",
+    "date": "Mon May 20",
+    "topic": "Alignment (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 15.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%2015%20-%20Alignment%20by%20SFT.pdf"
+      }
+    ],
+    "materials_text": "lecture 15.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "16",
+    "date": "Wed May 22",
+    "topic": "Alignment (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 16.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%2016%20-%20Alignment%20by%20RLHF.pdf"
+      }
+    ],
+    "materials_text": "lecture 16.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "-",
+    "date": "Mon May 27",
+    "topic": "Memorial Day - no classes",
+    "topic_links": [],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "Assignment 4 due",
+    "deadline_links": []
+  },
+  {
+    "num": "17",
+    "date": "Wed May 29",
+    "topic": "Evals (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 17.pdf",
+        "url": "https://github.com/stanford-cs336/spring2024-lectures/blob/main/nonexecutable/Lecture%2017%20-%20Evals.pdf"
+      }
+    ],
+    "materials_text": "lecture 17.pdf",
+    "deadlines": "Assignment 5 out [code] [preview]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment5-alignment"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/spring2024-assignment5-alignment/blob/master/cs336_spring2024_assignment5_alignment.pdf"
+      }
+    ]
+  },
+  {
+    "num": "18",
+    "date": "Mon June 3",
+    "topic": "Guest lecture by Ce Zhang",
+    "topic_links": [
+      {
+        "text": "Ce Zhang",
+        "url": "https://zhangce.github.io/"
+      }
+    ],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "19",
+    "date": "Wed June 5",
+    "topic": "Guest lecture by Aakanksha Chowdhery",
+    "topic_links": [
+      {
+        "text": "Aakanksha Chowdhery",
+        "url": "https://www.achowdhery.com"
+      }
+    ],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "",
+    "deadline_links": []
+  }
+]

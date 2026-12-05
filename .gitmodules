@@ -1,0 +1,77 @@
+[submodule "website"]
+	path = official/website
+	url = https://github.com/stanford-cs336/stanford-cs336.github.io.git
+	branch = main
+	shallow = true
+[submodule "lectures/spring2026"]
+	path = official/lectures/spring2026
+	url = https://github.com/stanford-cs336/lectures.git
+	shallow = true
+[submodule "lectures/spring2025"]
+	path = official/lectures/spring2025
+	url = https://github.com/stanford-cs336/spring2025-lectures.git
+	shallow = true
+[submodule "lectures/spring2024"]
+	path = official/lectures/spring2024
+	url = https://github.com/stanford-cs336/spring2024-lectures.git
+	shallow = true
+[submodule "assignments/spring2026/assignment1-basics"]
+	path = official/assignments/spring2026/assignment1-basics
+	url = https://github.com/stanford-cs336/assignment1-basics.git
+	shallow = true
+[submodule "assignments/spring2026/assignment2-systems"]
+	path = official/assignments/spring2026/assignment2-systems
+	url = https://github.com/stanford-cs336/assignment2-systems.git
+	shallow = true
+[submodule "assignments/spring2026/assignment3-scaling"]
+	path = official/assignments/spring2026/assignment3-scaling
+	url = https://github.com/stanford-cs336/assignment3-scaling.git
+	shallow = true
+[submodule "assignments/spring2026/assignment4-data"]
+	path = official/assignments/spring2026/assignment4-data
+	url = https://github.com/stanford-cs336/assignment4-data.git
+	shallow = true
+[submodule "assignments/spring2026/assignment5-alignment"]
+	path = official/assignments/spring2026/assignment5-alignment
+	url = https://github.com/stanford-cs336/assignment5-alignment.git
+	shallow = true
+[submodule "assignments/spring2025/assignment1-basics"]
+	path = official/assignments/spring2025/assignment1-basics
+	url = https://github.com/stanford-cs336/assignment1-basics.git
+	shallow = true
+[submodule "assignments/spring2025/assignment2-systems"]
+	path = official/assignments/spring2025/assignment2-systems
+	url = https://github.com/stanford-cs336/assignment2-systems.git
+	shallow = true
+[submodule "assignments/spring2025/assignment3-scaling"]
+	path = official/assignments/spring2025/assignment3-scaling
+	url = https://github.com/stanford-cs336/assignment3-scaling.git
+	shallow = true
+[submodule "assignments/spring2025/assignment4-data"]
+	path = official/assignments/spring2025/assignment4-data
+	url = https://github.com/stanford-cs336/assignment4-data.git
+	shallow = true
+[submodule "assignments/spring2025/assignment5-alignment"]
+	path = official/assignments/spring2025/assignment5-alignment
+	url = https://github.com/stanford-cs336/assignment5-alignment.git
+	shallow = true
+[submodule "assignments/spring2024/assignment1-basics"]
+	path = official/assignments/spring2024/assignment1-basics
+	url = https://github.com/stanford-cs336/spring2024-assignment1-basics.git
+	shallow = true
+[submodule "assignments/spring2024/assignment2-systems"]
+	path = official/assignments/spring2024/assignment2-systems
+	url = https://github.com/stanford-cs336/spring2024-assignment2-systems.git
+	shallow = true
+[submodule "assignments/spring2024/assignment3-scaling"]
+	path = official/assignments/spring2024/assignment3-scaling
+	url = https://github.com/stanford-cs336/spring2024-assignment3-scaling.git
+	shallow = true
+[submodule "assignments/spring2024/assignment4-data"]
+	path = official/assignments/spring2024/assignment4-data
+	url = https://github.com/stanford-cs336/spring2024-assignment4-data.git
+	shallow = true
+[submodule "assignments/spring2024/assignment5-alignment"]
+	path = official/assignments/spring2024/assignment5-alignment
+	url = https://github.com/stanford-cs336/spring2024-assignment5-alignment.git
+	shallow = true

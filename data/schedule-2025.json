@@ -1,0 +1,374 @@
+[
+  {
+    "num": "1",
+    "date": "Tues April 1",
+    "topic": "Overview, tokenization (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_01.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_01.json"
+      }
+    ],
+    "materials_text": "lecture_01.py",
+    "deadlines": "Assignment 1 out [code] [preview] [leaderboard]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/assignment1-basics/tree/main"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/assignment1-basics/blob/main/cs336_spring2025_assignment1_basics.pdf"
+      },
+      {
+        "text": "leaderboard",
+        "url": "https://github.com/stanford-cs336/spring2025-assignment1-basics-leaderboard/tree/master"
+      }
+    ]
+  },
+  {
+    "num": "2",
+    "date": "Thurs April 3",
+    "topic": "PyTorch, resource accounting (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_02.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_02.json"
+      }
+    ],
+    "materials_text": "lecture_02.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "3",
+    "date": "Tues April 8",
+    "topic": "Architectures, hyperparameters (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 3.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/e9cb2488fdb53ea37f0e38924ec3a1701925cef3/nonexecutable/2025%20Lecture%203%20-%20architecture.pdf"
+      }
+    ],
+    "materials_text": "lecture 3.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "4",
+    "date": "Thurs April 10",
+    "topic": "Mixture of experts (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 4.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/98455ec198c9a88ec1ab2b1c4058662431b54ce3/nonexecutable/2025%20Lecture%204%20-%20MoEs.pdf"
+      }
+    ],
+    "materials_text": "lecture 4.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "5",
+    "date": "Tues April 15",
+    "topic": "GPUs (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 5.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/main/nonexecutable/2025%20Lecture%205%20-%20GPUs.pdf"
+      }
+    ],
+    "materials_text": "lecture 5.pdf",
+    "deadlines": "Assignment 1 due Assignment 2 out [code] [preview] [leaderboard]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/assignment2-systems/tree/main"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/assignment2-systems/blob/main/cs336_spring2025_assignment2_systems.pdf"
+      },
+      {
+        "text": "leaderboard",
+        "url": "https://github.com/stanford-cs336/assignment2-systems-leaderboard/tree/main"
+      }
+    ]
+  },
+  {
+    "num": "6",
+    "date": "Thurs April 17",
+    "topic": "Kernels, Triton (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_06.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_06.json"
+      }
+    ],
+    "materials_text": "lecture_06.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "7",
+    "date": "Tues April 22",
+    "topic": "Parallelism (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 7.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/4eff81bee0a853217209e163936b264f03572b66/nonexecutable/2025%20Lecture%207%20-%20Parallelism%20basics.pdf"
+      }
+    ],
+    "materials_text": "lecture 7.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "8",
+    "date": "Thurs April 24",
+    "topic": "Parallelism (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_08.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_08.json"
+      }
+    ],
+    "materials_text": "lecture_08.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "9",
+    "date": "Tues April 29",
+    "topic": "Scaling laws (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 9.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/fb79eb018fa047bf99c4c785dcbbd62fff361e54/nonexecutable/2025%20Lecture%209%20-%20Scaling%20laws%20basics.pdf"
+      }
+    ],
+    "materials_text": "lecture 9.pdf",
+    "deadlines": "Assignment 3 out [code] [preview]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/assignment3-scaling/tree/main"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/assignment3-scaling/blob/main/cs336_spring2025_assignment3_scaling.pdf"
+      }
+    ]
+  },
+  {
+    "num": "",
+    "date": "Wed April 30",
+    "topic": "",
+    "topic_links": [],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "Assignment 2 due",
+    "deadline_links": []
+  },
+  {
+    "num": "10",
+    "date": "Thurs May 1",
+    "topic": "Inference (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_10.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_10.json"
+      }
+    ],
+    "materials_text": "lecture_10.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "11",
+    "date": "Tues May 6",
+    "topic": "Scaling laws (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 11.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/00191bba00d6d64621dc46ccaed9122681413a24/nonexecutable/2025%20Lecture%2011%20-%20Scaling%20details.pdf"
+      }
+    ],
+    "materials_text": "lecture 11.pdf",
+    "deadlines": "Assignment 3 due Assignment 4 out [code] [preview] [leaderboard]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/assignment4-data/tree/main"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/assignment4-data/blob/main/cs336_spring2025_assignment4_data.pdf"
+      },
+      {
+        "text": "leaderboard",
+        "url": "https://github.com/stanford-cs336/assignment4-data-leaderboard"
+      }
+    ]
+  },
+  {
+    "num": "12",
+    "date": "Thurs May 8",
+    "topic": "Evaluation (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_12.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_12.json"
+      }
+    ],
+    "materials_text": "lecture_12.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "13",
+    "date": "Tues May 13",
+    "topic": "Data (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_13.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_13.json"
+      }
+    ],
+    "materials_text": "lecture_13.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "14",
+    "date": "Thurs May 15",
+    "topic": "Data (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_14.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_14.json"
+      }
+    ],
+    "materials_text": "lecture_14.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "15",
+    "date": "Tues May 20",
+    "topic": "Alignment - SFT/RLHF (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 15.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/61eddac004df975466cff0329b615f2d24230069/nonexecutable/2025%20Lecture%2015%20-%20RLHF%20Alignment.pdf"
+      }
+    ],
+    "materials_text": "lecture 15.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "16",
+    "date": "Thurs May 22",
+    "topic": "Alignment - RL (Tatsu)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture 16.pdf",
+        "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/e94e33f433985e57036b25215dff2a4292e67a4f/nonexecutable/2025%20Lecture%2016%20-%20RLVR.pdf"
+      }
+    ],
+    "materials_text": "lecture 16.pdf",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "",
+    "date": "Fri May 23",
+    "topic": "",
+    "topic_links": [],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "Assignment 4 due Assignment 5 out [code] [preview]",
+    "deadline_links": [
+      {
+        "text": "code",
+        "url": "https://github.com/stanford-cs336/assignment5-alignment"
+      },
+      {
+        "text": "preview",
+        "url": "https://github.com/stanford-cs336/assignment5-alignment/blob/master/cs336_spring2025_assignment5_alignment.pdf"
+      }
+    ]
+  },
+  {
+    "num": "17",
+    "date": "Tues May 27",
+    "topic": "Alignment - RL (Percy)",
+    "topic_links": [],
+    "materials": [
+      {
+        "text": "lecture_17.py",
+        "url": "https://cs336.stanford.edu/spring2025-lectures/?trace=var/traces/lecture_17.json"
+      }
+    ],
+    "materials_text": "lecture_17.py",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "18",
+    "date": "Thurs May 29",
+    "topic": "Guest Lecture by Junyang Lin",
+    "topic_links": [
+      {
+        "text": "Junyang Lin",
+        "url": "https://justinlin610.github.io/"
+      }
+    ],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "19",
+    "date": "Tues June 3",
+    "topic": "Guest lecture by Mike Lewis",
+    "topic_links": [
+      {
+        "text": "Mike Lewis",
+        "url": "https://ai.meta.com/people/209431298931133/mike-lewis/"
+      }
+    ],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "",
+    "deadline_links": []
+  },
+  {
+    "num": "",
+    "date": "Fri June 6",
+    "topic": "",
+    "topic_links": [],
+    "materials": [],
+    "materials_text": "",
+    "deadlines": "Assignment 5 due",
+    "deadline_links": []
+  }
+]
